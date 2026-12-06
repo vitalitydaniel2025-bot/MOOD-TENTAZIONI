@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mood Tentazioni · Heladería artesanal y cafetería en Boedo</title>
+<meta name="description" content="Helado artesanal y cafetería en Av. Boedo 510. Delivery sin cargo en Boedo. 4.4 ★ en Google.">
+<meta property="og:title" content="Mood Tentazioni · Helado artesanal y cafetería en Boedo">
+<meta property="og:description" content="Helado artesanal cremoso, café de especialidad y delivery sin cargo en Boedo. Pedí por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1200&q=70">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFDF9;--card:#FFFFFF;--line:#F2E8DF;--ink:#2B1E1A;--red:#C84B31;--gold:#D99B52;--soft:#6e5a52;--cream:#f6e9da}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 'Plus Jakarta Sans',sans-serif}
+h1,h2,h3,.logo{font-family:'Playfair Display',serif;line-height:1.15}
+a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover;background:var(--cream)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.banner{background:var(--ink);color:#f3dcc0;text-align:center;font-size:.78rem;padding:6px 12px}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,253,249,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:18px;padding:12px 5%}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.04em;color:var(--red);text-decoration:none;margin-right:auto}
+nav a.l{text-decoration:none;font-size:.92rem;font-weight:500}nav a.l:hover{color:var(--red)}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 .95rem 'Plus Jakarta Sans',sans-serif;padding:12px 22px;border-radius:999px;text-decoration:none;background:var(--red);color:#fff;transition:transform .15s,background .15s}
+.btn:hover{background:#a93b24;transform:translateY(-1px)}.btn.alt{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}.btn.alt:hover{background:var(--cream)}
+.btn.sm{padding:9px 16px;font-size:.88rem}
+.hero{position:relative;min-height:78vh;display:flex;align-items:center;padding:60px 5%;background:var(--cream) url('https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1800&q=75') center/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(95deg,rgba(255,253,249,.97) 30%,rgba(255,253,249,.55) 70%,rgba(255,253,249,.15))}
+.hero>div{position:relative;max-width:640px}
+.badge{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--ink);padding:7px 14px;border-radius:999px;font-size:.84rem;font-weight:600;margin-bottom:20px}.badge b{color:var(--gold)}
+h1{font-size:clamp(2.1rem,5.5vw,3.7rem);font-weight:800;margin-bottom:18px}
+.hero p{font-size:1.08rem;color:var(--soft);margin-bottom:28px;max-width:540px}.hero p b{color:var(--ink)}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:72px 5%;max-width:1180px;margin:auto}
+h2{font-size:clamp(1.7rem,4vw,2.5rem);margin-bottom:8px}.sub{color:var(--soft);margin-bottom:28px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.chip{border:1.5px solid var(--line);background:#fff;padding:8px 18px;border-radius:999px;font:500 .9rem 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/3;overflow:hidden}.card .b{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:1.2rem}.card p{color:var(--soft);font-size:.92rem;flex:1}
+.price{font-weight:700;font-size:1.25rem;color:var(--red)}.card .f{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.flav{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+.cat{margin-bottom:22px}.cat h3{font-size:1.1rem;margin-bottom:10px;color:var(--red)}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{border:1.5px solid var(--line);background:var(--bg);padding:8px 16px;border-radius:999px;cursor:pointer;font:500 .9rem 'Plus Jakarta Sans',sans-serif;color:var(--ink)}
+.opt[aria-pressed=true]{background:var(--gold);border-color:var(--gold);font-weight:700}.opt[aria-pressed=true]::before{content:"✓ "}
+.cartbox{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.item{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px dashed var(--line)}
+.item .n{flex:1;font-weight:600;font-size:.95rem}.item small{display:block;color:var(--soft);font-weight:400}
+.q{display:flex;align-items:center;gap:8px}.q button{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--ink);background:#fff;font-size:1.1rem;cursor:pointer;line-height:1}
+.total{display:flex;justify-content:space-between;font:700 1.5rem 'Playfair Display',serif;padding:16px 0}
+label{display:block;font-weight:600;font-size:.88rem;margin:12px 0 6px}
+select,input[type=text]{width:100%;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;background:var(--bg);color:var(--ink)}
+.empty{color:var(--soft);padding:14px 0}.sel{font-size:.9rem;color:var(--soft);margin-top:6px}
+.rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.rev .card{padding:24px;gap:10px}.stars{color:var(--gold);letter-spacing:2px}.rev em{font-family:'Playfair Display',serif;font-size:1.08rem;font-style:normal}.rev small{color:var(--soft);font-weight:600}
+footer{background:var(--ink);color:#f3dcc0;padding:56px 5%}footer .in{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px}
+footer h3{color:#fff;margin-bottom:10px;font-size:1.15rem}footer a{color:#f3dcc0}footer p{margin-bottom:6px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;box-shadow:0 8px 24px rgba(43,30,26,.3)}
+@media(max-width:860px){nav a.l{display:none}.cartbox{grid-template-columns:1fr}.hero::before{background:rgba(255,253,249,.88)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<div class="banner">VERSIÓN DE MUESTRA — Lista para activar en el dominio oficial de Mood Tentazioni</div>
+<nav><a class="logo" href="#top">MOOD TENTAZIONI</a>
+<a class="l" href="#catalogo">Potes y Cafetería</a><a class="l" href="#sabores">Carta de Sabores</a><a class="l" href="#carrito">Carrito de Pedido</a><a class="l" href="#ubicacion">Ubicación</a>
+<a class="btn sm" href="#carrito" id="navCart">Mi Pedido (0)</a></nav>
+
+<header class="hero" id="top"><div>
+<span class="badge"><b>★ 4.4</b> en Google (+1.390 reseñas) • Delivery sin cargo en Boedo</span>
+<h1>El mejor helado artesanal y cafetería de Boedo, directo a tu casa</h1>
+<p>Helado de elaboración <b>artesanal y fresca</b>, café de especialidad y pastelería del día. Delivery sin cargo al <b>11 5928-8157</b>, con atención de 08:30 a 00:00 hs.</p>
+<div class="row"><a class="btn" href="#catalogo">Armar mi Pedido</a>
+<a class="btn alt" href="https://wa.me/5491159288157?text=Hola!%20Quisiera%20hacer%20un%20pedido%20en%20Mood%20Tentazioni" target="_blank" rel="noopener">Pedir por WhatsApp</a></div>
+</div></header>
+
+<section id="catalogo"><h2>Catálogo con Carrito Directo</h2><p class="sub">Elegí tus potes y sumalos al pedido. Los precios son estimados.</p>
+<div class="filters" role="group" aria-label="Filtrar productos">
+<button class="chip" data-f="all" aria-pressed="true">Todos</button><button class="chip" data-f="helado" aria-pressed="false">Helados por Kilo</button><button class="chip" data-f="cafe" aria-pressed="false">Cafetería &amp; Dulces</button></div>
+<div class="grid" id="grid"></div></section>
+
+<section id="sabores"><h2>Selector de Sabores</h2><p class="sub">Tildá los sabores que querés en tus potes. Se agregan al pedido.</p>
+<div class="flav" id="flav"></div><p class="sel" id="selTxt"></p></section>
+
+<section id="carrito"><h2>Tu Pedido</h2><p class="sub">Revisá cantidades, elegí cómo recibirlo y enviá la orden lista por WhatsApp.</p>
+<div class="cartbox"><div class="panel"><div id="items"></div><div class="total"><span>Total</span><span id="total">$0</span></div></div>
+<div class="panel"><label for="mode">Modalidad</label>
+<select id="mode"><option value="Delivery sin cargo en Boedo">Delivery sin cargo en Boedo</option><option value="Retiro en Av. Boedo 510">Retiro en Av. Boedo 510</option></select>
+<div id="addrWrap"><label for="addr">Dirección de entrega</label><input type="text" id="addr" placeholder="Calle, número, piso/depto" autocomplete="street-address"></div>
+<label for="name">Tu nombre</label><input type="text" id="name" placeholder="Nombre" autocomplete="name">
+<p class="sub" style="margin:14px 0">Se abrirá WhatsApp con el pedido detallado.</p>
+<button class="btn" style="width:100%" id="send">Enviar Orden Lista por WhatsApp</button></div></div></section>
+
+<section><h2>Opiniones Reales en Google</h2><p class="sub">4.4 ★ con casi 1.400 reseñas de vecinos de Boedo.</p>
+<div class="rev">
+<div class="card"><div class="stars">★★★★★</div><em>“El mejor helado de todo Boedo, súper artesanal y cremoso. La atención también increíble.”</em><small>Cliente en Google</small></div>
+<div class="card"><div class="stars">★★★★★</div><em>“Miles de opciones, desde el café que es buenísimo hasta el helado artesanal. Todo súper fresco.”</em><small>Cliente en Google</small></div>
+<div class="card"><div class="stars">★★★★★</div><em>“Ambiente tranquilo, excelente limpieza y entrega rápida sin cargo en el barrio.”</em><small>Cliente en Google</small></div>
+</div></section>
+
+<footer id="ubicacion"><div class="in">
+<div><h3>Mood Tentazioni</h3><p>Av. Boedo 510, Boedo, CABA</p><p style="margin:14px 0"><a class="btn sm" style="color:#fff" href="https://maps.google.com/?q=Av.+Boedo+510,+Boedo,+Buenos+Aires" target="_blank" rel="noopener">Abrir en Google Maps</a></p></div>
+<div><h3>Horarios</h3><p>Domingos a Jueves: 08:30 a 00:00 hs</p><p>Viernes y Sábados: 08:30 a 01:00 hs</p></div>
+<div><h3>WhatsApp Delivery sin cargo</h3><p><a href="tel:+5491159288157">+54 9 11 5928-8157</a></p><p><a href="https://wa.me/5491159288157?text=Hola!%20Quisiera%20hacer%20un%20pedido%20en%20Mood%20Tentazioni" target="_blank" rel="noopener">Escribinos por WhatsApp</a></p></div>
+</div></footer>
+<a class="btn fab" href="#carrito" id="fab">Mi Pedido (0)</a>
+
+<script>
+const IMG=u=>`https://images.unsplash.com/photo-${u}?auto=format&fit=crop&w=800&q=70`;
+const P=[
+{id:1,t:'Pote 1 Kg Helado Artesanal',d:'Hasta 4 sabores a elección + 2 cucuruchos de regalo.',p:26000,c:'helado',i:'1563805042-7684c019e1cb'},
+{id:2,t:'Pote 1/2 Kg Helado Artesanal',d:'Hasta 3 sabores a elección.',p:15000,c:'helado',i:'1501443762994-82bd5dace89a'},
+{id:3,t:'Pote 1/4 Kg Helado Artesanal',d:'Hasta 2 sabores a elección.',p:8500,c:'helado',i:'1488900128323-21503983a07e'},
+{id:4,t:'Pack 4 Cucuruchos Artesanales',d:'Crocantes y recién horneados.',p:3200,c:'helado',i:'1497034825429-c343d7c6a68f'},
+{id:5,t:'Promo Café de Especialidad + 2 Medialunas',d:'Ideal para desayuno o merienda.',p:6800,c:'cafe',i:'1495474472287-4d71bcdd2085'},
+{id:6,t:'Café con Leche + Porción de Torta Artesanal',d:'Pastelería fresca del día.',p:9500,c:'cafe',i:'1578985545062-69928b1d9587'}];
+const F={'Dulces de Leche':['Dulce de Leche Granizado','Dulce de Leche Clásico','Dulce de Leche con Brownie'],
+'Chocolates':['Chocolate con Almendras','Chocolate Amargo','Chocolate Suizo'],
+'Cremas':['Tramontana','Sambayón','Crema Americana','Vainilla'],
+'Frutales al Agua':['Frutilla a la Reina','Limón al Agua','Maracuyá','Durazno']};
+const $=s=>document.querySelector(s),money=n=>'$'+n.toLocaleString('es-AR');
+let cart={},sel=new Set();
+function grid(f='all'){$('#grid').innerHTML=P.filter(x=>f=='all'||x.c==f).map(x=>`<article class="card"><div class="ph"><img src="${IMG(x.i)}" alt="${x.t}" loading="lazy" onerror="this.style.display='none'"></div><div class="b"><h3>${x.t}</h3><p>${x.d}</p><div class="f"><span class="price">${money(x.p)}</span><button class="btn sm" data-add="${x.id}">+ Agregar al carrito</button></div></div></article>`).join('')}
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c==b));grid(b.dataset.f)});
+$('#grid').onclick=e=>{const a=e.target.dataset.add;if(a){cart[a]=(cart[a]||0)+1;render()}};
+$('#flav').innerHTML=Object.entries(F).map(([k,v])=>`<div class="cat"><h3>${k}</h3><div class="opts">${v.map(s=>`<button class="opt" aria-pressed="false" data-s="${s}">${s}</button>`).join('')}</div></div>`).join('');
+$('#flav').onclick=e=>{const s=e.target.dataset.s;if(!s)return;sel.has(s)?sel.delete(s):sel.add(s);e.target.setAttribute('aria-pressed',sel.has(s));render()};
+function render(){const ids=Object.keys(cart).filter(k=>cart[k]>0);let tot=0,n=0;
+$('#items').innerHTML=ids.length?ids.map(k=>{const x=P.find(p=>p.id==k);tot+=x.p*cart[k];n+=cart[k];return `<div class="item"><div class="n">${x.t}<small>${money(x.p)} c/u</small></div><div class="q"><button data-m="${k}" aria-label="Quitar uno">−</button><b>${cart[k]}</b><button data-p="${k}" aria-label="Agregar uno">+</button></div></div>`}).join('')+(sel.size?`<div class="item"><div class="n">Sabores elegidos<small>${[...sel].join(', ')}</small></div></div>`:''):'<p class="empty">Todavía no agregaste productos. Elegí algo del catálogo.</p>';
+$('#total').textContent=money(tot);$('#navCart').textContent=$('#fab').textContent=`Mi Pedido (${n})`;
+$('#selTxt').textContent=sel.size?`${sel.size} sabor(es) elegido(s): ${[...sel].join(', ')}`:''}
+$('#items').onclick=e=>{const m=e.target.dataset.m,p=e.target.dataset.p;if(m)cart[m]--;if(p)cart[p]++;render()};
+$('#mode').onchange=()=>{$('#addrWrap').style.display=$('#mode').value.startsWith('Delivery')?'block':'none'};
+$('#send').onclick=()=>{const ids=Object.keys(cart).filter(k=>cart[k]>0);if(!ids.length){alert('Agregá al menos un producto al pedido.');return}
+const mode=$('#mode').value,del=mode.startsWith('Delivery'),addr=$('#addr').value.trim();
+if(del&&!addr){$('#addr').focus();alert('Escribí la dirección de entrega.');return}
+let t=0,l=['*Pedido Mood Tentazioni*',$('#name').value.trim()?'Nombre: '+$('#name').value.trim():'',''].filter((x,i)=>x||i==2);
+ids.forEach(k=>{const x=P.find(p=>p.id==k);t+=x.p*cart[k];l.push(`• ${cart[k]} x ${x.t} — ${money(x.p*cart[k])}`)});
+if(sel.size)l.push('','Sabores: '+[...sel].join(', '));
+l.push('','*Total: '+money(t)+'*','Modalidad: '+mode);if(del)l.push('Dirección: '+addr);
+window.open('https://wa.me/5491159288157?text='+encodeURIComponent(l.join('\n')),'_blank')};
+grid();render();
+</script></body></html>
+Buenos días, equipo de Almagro Pet. ¿Cómo están?
+Mi nombre es Rodrigo, soy diseñador web acá en Almagro. Vi su excelente puntuación en Google (4.9 estrellas y más de 230 reseñas) y noté que todavía no cuentan con un sitio web propio para que los vecinos puedan ver su catálogo por categoría, armar pedidos de alimento o sacar turno para peluquería canina directo por WhatsApp.
+Me tomé el atrevimiento de armarles sin compromiso esta muestra de cómo quedaría su página para que puedan evaluarla:
+👉 https://vitalitydaniel2025-bot.github.io/Almagro-Pet/
+Si les gusta cómo quedó y les interesa activarla con su propio dominio, quedo a su entera disposición. ¡Saludos cordiales!
